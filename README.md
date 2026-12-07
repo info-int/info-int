@@ -1,4 +1,4 @@
-### Hi I am Callum:
+### Hi I am Callum 👋
 #### Founder / Lead AI Engineer, Roscommon Systems · LIMA · agents, MCP, applied AI
 
 <!---
